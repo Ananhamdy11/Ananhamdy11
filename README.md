@@ -1,121 +1,129 @@
 
+<!-- ===================== HERO ===================== -->
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:4B0082,50:6C2BD9,100:A855F7&text=Anan%20Hamdy&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Frontend%20Developer%20%7C%20React%20%7C%20Next.js%20%7C%20TypeScript&descSize=17&descAlignY=58"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=8&color=8B5CF6"/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=700&lines=Frontend+Developer;React+%26+Next.js+Developer;TypeScript+Enthusiast;Building+Modern+Web+Experiences" />
+<br/>
+
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=38&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=800&height=70&lines=ANAN+HAMDY;Frontend+Developer;React+%7C+Next.js+%7C+TypeScript" />
 
 <p>
+  <img src="https://img.shields.io/badge/BASED_IN-EGYPT-8B5CF6?style=flat-square"/>
+  <img src="https://img.shields.io/badge/OPEN_TO-OPPORTUNITIES-22C55E?style=flat-square"/>
+</p>
+
+<h3>
+  Crafting Digital Experiences.
+  <br/>
+  Building Interfaces That Matter.
+</h3>
+
+<p>
+  Frontend Developer focused on building modern, scalable<br/>
+  and high-performance web applications.
+</p>
+
+<br/>
+
 <a href="https://github.com/Ananhamdy11">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-Explore_My_Code-181717?style=for-the-badge&logo=github"/>
 </a>
 <a href="https://www.linkedin.com/in/anan-hamdy-b2a6ba203/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
 <a href="mailto:ananhamdy1911@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Email-Contact_Me-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
-</p>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=8B5CF6"/>
 
 </div>
 
----
+<!-- ===================== ABOUT ===================== -->
 
-## 💜 About Me
+## `01` — WHO AM I?
 
-```yaml
-name: Anan Hamdy
-role: Frontend Developer
-company: NeoVidia Tech
-location: Egypt 🇪🇬
+<table>
+<tr>
+<td width="60%" valign="top">
 
-specialization:
-  - React.js
-  - Next.js
-  - TypeScript
-  - JavaScript
+### Hey, I'm Anan! 👋
 
-also_work_with:
-  - Flutter
-  - Dart
-  - Firebase
-  - REST APIs
-  - Socket.IO
+I'm a **Frontend Developer at NeoVidia Tech**, passionate about creating intuitive and engaging digital experiences.
 
-interests:
-  - Frontend Architecture
-  - UI/UX Implementation
-  - Performance Optimization
-  - Scalable Applications
-```
+My main focus is frontend development, especially building applications with React, Next.js, and TypeScript.
 
-I'm a Frontend Developer passionate about building modern, responsive, and user-friendly web applications.
+I enjoy turning complex ideas and designs into clean, reusable, and responsive interfaces.
 
-I enjoy transforming UI/UX designs into clean, reusable components and creating smooth user experiences using modern frontend technologies.
+**What I care about:**
 
----
+- Writing clean and maintainable code.
+- Building reusable components.
+- Creating responsive user interfaces.
+- Improving application performance.
+- Learning modern frontend architecture.
 
-## 💼 Professional Experience
+</td>
+<td width="40%" valign="center">
 
-**Frontend Developer @ NeoVidia Tech**
+<div align="center">
 
-Working on production web applications and collaborating with backend developers, UI/UX designers, and product teams.
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js&perline=2" />
 
-- Developing responsive and reusable UI components.
-- Integrating REST APIs and real-time services.
-- Implementing authentication and authorization.
-- Improving frontend performance and user experience.
-- Maintaining scalable and clean frontend architecture.
+<br/><br/>
 
----
+**CURRENT ROLE**
 
-## 🚀 Featured Projects
+Frontend Developer
 
-### 📖 Quran Academy
+**COMPANY**
 
-Educational platform for online Quran learning.
+NeoVidia Tech
 
-**Contributions:**
-- Developed Teachers and Students Dashboards.
-- Integrated REST APIs.
-- Implemented Firebase Cloud Messaging.
-- Built real-time notifications using Socket.IO.
-- Developed responsive frontend interfaces.
+**LOCATION**
 
-**Technologies:**
+Egypt 🇪🇬
 
-`React` `Firebase` `Socket.IO`
+**SECONDARY SKILL**
 
-🔗 [Live Website](https://waaiacademy.com/)
+Flutter Development
+
+</div>
+
+</td>
+</tr>
+</table>
 
 ---
 
-### 🚀 Jupiter Egypt
+<!-- ===================== TECH STACK ===================== -->
 
-Educational platform focused on Programming, Artificial Intelligence, and STEM education.
-
-**Contributions:**
-- Developed and maintained frontend features.
-- Built reusable UI components.
-- Implemented responsive interfaces.
-- Integrated backend APIs.
-- Improved application performance.
-- Collaborated with UI/UX and backend teams.
-
-**Technologies:**
-
-`React` `TypeScript` `React Query` `Tailwind CSS`
-
-🔗 [Live Website](https://jupiter-egy.com/)
-
----
-
-## 🛠️ Tech Stack
+## `02` — TECH ARSENAL
 
 ### Frontend Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,bootstrap"/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,bootstrap&theme=dark"/>
+</p>
+
+### State Management & Data Fetching
+
+<p>
+<img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white"/>
+<img src="https://img.shields.io/badge/React_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white"/>
+<img src="https://img.shields.io/badge/Context_API-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+</p>
+
+### Backend Integration & Services
+
+<p>
+<img src="https://skillicons.dev/icons?i=firebase,nodejs"/>
+<img src="https://img.shields.io/badge/REST_APIs-6366F1?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio"/>
 </p>
 
 ### Mobile Development
@@ -124,100 +132,209 @@ Educational platform focused on Programming, Artificial Intelligence, and STEM e
 <img src="https://skillicons.dev/icons?i=flutter,dart"/>
 </p>
 
-### Backend & Services
+### Tools & Workflow
 
 <p>
-<img src="https://skillicons.dev/icons?i=firebase,nodejs"/>
-</p>
-
-### Tools & Platforms
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,figma,vercel,postman,vscode"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,vercel"/>
 </p>
 
 ---
 
-## 🧠 Core Skills
+<!-- ===================== EXPERIENCE ===================== -->
 
-- Component-Based Architecture
+## `03` — PROFESSIONAL JOURNEY
+
+<table>
+<tr>
+<td width="100%">
+
+### 💼 Frontend Developer
+
+**NeoVidia Tech** · Current Position
+
+Working on production-level web applications and collaborating with cross-functional teams.
+
+**Responsibilities & Contributions**
+
+- Developing and maintaining modern frontend applications.
+- Building reusable and responsive components.
+- Integrating REST APIs and backend services.
+- Implementing real-time features and notifications.
+- Working with authentication and authorization flows.
+- Improving user experience and application performance.
+- Collaborating with UI/UX designers and backend engineers.
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- ===================== PROJECTS ===================== -->
+
+## `04` — SELECTED WORK
+
+A look at some of the production projects I've contributed to.
+
+### 01. Quran Academy
+
+<p>
+<img src="https://img.shields.io/badge/EDUCATION-PLATFORM-8B5CF6?style=flat-square"/>
+<img src="https://img.shields.io/badge/STATUS-LIVE-22C55E?style=flat-square"/>
+</p>
+
+An online Quran learning platform providing an interactive educational experience for students and teachers.
+
+**My Contributions**
+
+- Developed Teachers Dashboard.
+- Developed Students Dashboard.
+- Integrated REST APIs.
+- Implemented Firebase Cloud Messaging (FCM).
+- Built real-time notifications using Socket.IO.
+- Developed responsive interfaces.
+
+**Stack**
+
+`React` `Firebase` `Socket.IO`
+
+<div align="right">
+<a href="https://waaiacademy.com/">
+  <img src="https://img.shields.io/badge/VIEW_LIVE_PROJECT-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+</div>
+
+---
+
+### 02. Jupiter Egypt
+
+<p>
+<img src="https://img.shields.io/badge/EDTECH-PLATFORM-8B5CF6?style=flat-square"/>
+<img src="https://img.shields.io/badge/STATUS-LIVE-22C55E?style=flat-square"/>
+</p>
+
+An educational platform focused on Programming, Artificial Intelligence, and STEM education through interactive learning experiences.
+
+**My Contributions**
+
+- Developed and maintained frontend features.
+- Built reusable UI components.
+- Implemented responsive interfaces.
+- Integrated backend APIs.
+- Improved performance and user experience.
+- Collaborated with backend engineers and UI/UX designers.
+
+**Stack**
+
+`React` `TypeScript` `React Query` `Tailwind CSS`
+
+<div align="right">
+<a href="https://jupiter-egy.com/">
+  <img src="https://img.shields.io/badge/VIEW_LIVE_PROJECT-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+</div>
+
+---
+
+<!-- ===================== EXPERTISE ===================== -->
+
+## `05` — WHAT I BRING TO THE TABLE
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ⚛️ Frontend Engineering
+
+- React.js
+- Next.js
+- TypeScript
+- JavaScript
+- Component Architecture
+- Responsive Design
+
+</td>
+<td width="50%" valign="top">
+
+### ⚡ Development Practices
+
+- API Integration
 - State Management
-- REST API Integration
-- React Query
-- Authentication & Authorization
-- Responsive Web Design
-- Firebase Integration
-- Real-time Applications
 - Performance Optimization
-- Clean Code & Reusability
-- Git & GitHub
+- Authentication
+- Clean Code
+- Git Workflow
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 📊 GitHub Analytics
+<!-- ===================== GITHUB STATS ===================== -->
+
+## `06` — GITHUB ACTIVITY
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Ananhamdy11&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=A855F7"/>
+<img width="100%" src="https://github-readme-stats.vercel.app/api?username=Ananhamdy11&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=CBD5E1&rank_icon=github"/>
 
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Ananhamdy11&theme=tokyonight&hide_border=true&background=0D1117&ring=A855F7&fire=A855F7"/>
+<br/><br/>
 
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ananhamdy11&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A855F7"/>
+<img width="100%" src="https://streak-stats.demolab.com?user=Ananhamdy11&theme=transparent&hide_border=true&background=0D1117&ring=A78BFA&fire=8B5CF6&currStreakLabel=A78BFA&sideLabels=CBD5E1&dates=94A3B8"/>
+
+<br/><br/>
+
+<img width="65%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ananhamdy11&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=CBD5E1"/>
 
 </div>
 
 ---
 
-## 📈 Contribution Graph
+## `07` — CONTRIBUTION TIMELINE
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ananhamdy11&theme=tokyo-night&hide_border=true&area=true"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ananhamdy11&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=FFFFFF&area=true&hide_border=true&custom_title=My%20Contribution%20Graph"/>
 
 </div>
 
 ---
 
-## 🐍 Contribution Snake
+<!-- ===================== SNAKE ===================== -->
+
+## `08` — CONTRIBUTION SNAKE
 
 <div align="center">
 
-<img width="100%" src="https://github.com/Ananhamdy11/Ananhamdy11/blob/output/github-contribution-grid-snake.svg" alt="Contribution Snake"/>
+<img width="100%" src="https://raw.githubusercontent.com/Ananhamdy11/Ananhamdy11/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
 
 </div>
 
 ---
 
-## 📫 Let's Connect
+<!-- ===================== CONTACT ===================== -->
 
 <div align="center">
 
-<a href="https://github.com/Ananhamdy11">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+## LET'S BUILD SOMETHING GREAT.
+
+I'm always interested in connecting with developers, exploring new opportunities, and working on exciting projects.
+
+<br/>
+
+<a href="mailto:ananhamdy1911@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL_ME-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <a href="https://www.linkedin.com/in/anan-hamdy-b2a6ba203/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
+<img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="mailto:ananhamdy1911@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail"/>
-</a>
+<br/><br/>
 
-<a href="https://bsky.app/profile/Ananhamdy11">
-<img src="https://img.shields.io/badge/Bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=white"/>
-</a>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4C1D95,50:7C3AED,100:A78BFA&height=120&section=footer"/>
 
-</div>
-
----
-
-<div align="center">
-
-### 💜 Thanks for Visiting!
-
-*Building modern web experiences with creativity, clean code, and continuous learning.*
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=130&color=0:4B0082,100:A855F7"/>
+<sub>Designed with 💜 by Anan Hamdy · © 2026</sub>
 
 </div>
